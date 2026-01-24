@@ -4,6 +4,7 @@ This repository contains a comprehensive MATLAB/Simulink framework for the close
 
 
 📂 Repository Contents
+
 This repository includes all necessary files for the simulation and analysis of the SRM drive system:
 
 Simulink Model: SRM_Simulation.slx - The core control architecture and motor model.
@@ -16,6 +17,7 @@ Visuals: images/ - High-resolution waveforms and system schematics.
 
 
 📘 Project Description
+
 The system implements a robust closed-loop speed control for an SRM, targeting high steady-state stability and dynamic response. It utilizes position sensor-based feedback to manage commutation and current regulation.
 
 Key Features:
@@ -27,6 +29,7 @@ Performance Goal: Rapid reaching of reference speed (200 rad/s) with minimized o
 
 
 🚀 Technical Methodology Summary
+
 Motor Type: 6/4 Switched Reluctance Motor.
 
 Software: MATLAB/Simulink.
@@ -39,6 +42,7 @@ Purpose: To analyze the electromagnetic and mechanical behavior of SRM drives un
 
 
 📈 Simulation Results & Analysis
+
 The following results demonstrate the system's efficiency:
 
 Control System: Advanced architecture featuring hysteresis band integration.
@@ -51,6 +55,7 @@ Phase Currents: Switching logic visualization via hysteresis controller.
 
 
 ⚙️ Reproducibility
+
 Engineers and researchers can use this repository to:
 
 Validate SRM control algorithms.
@@ -61,6 +66,7 @@ Test different hysteresis band values to optimize switching frequency.
 
 
 📬 Contact
+
 For professional inquiries or technical collaboration:
 
 Developer: BYKforARGE
@@ -70,6 +76,7 @@ Title: Electrical & Electronics Engineer / Power Electronics Engineer
 LinkedIn: https://www.linkedin.com/in/mehmet-akif-baykal-29013121a/
 
 Email: mabaykal78@gmail.com
+
 
 
 
