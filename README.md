@@ -1,80 +1,69 @@
-\# Switched Reluctance Motor (SRM) Speed Control and Analysis
+Switched Reluctance Motor (SRM) Speed Control and Analysis
+
+This repository contains a comprehensive MATLAB/Simulink framework for the closed-loop speed control of a Switched Reluctance Motor (SRM). The project focuses on high-performance torque management and speed regulation using hysteresis current control strategies.
+
+📂 Repository Contents
+This repository includes all necessary files for the simulation and analysis of the SRM drive system:
+
+Simulink Model: SRM_Simulation.slx - The core control architecture and motor model.
+
+Parameters: SRM_Parameters.m - Initialization script for simulation variables and controller gains.
+
+Motor Data: srm64_60kw.mat - Detailed characteristic parameters for a 60kW SRM.
+
+Visuals: images/ - High-resolution waveforms and system schematics.
+
+📘 Project Description
+The system implements a robust closed-loop speed control for an SRM, targeting high steady-state stability and dynamic response. It utilizes position sensor-based feedback to manage commutation and current regulation.
+
+Key Features:
+Control Strategy: Hysteresis Current Control for precise phase current management.
+
+Power Electronics: Asymmetric Bridge Converter topology for independent phase excitation.
+
+Performance Goal: Rapid reaching of reference speed (200 rad/s) with minimized overshoot.
+
+🚀 Technical Methodology Summary
+Motor Type: 6/4 Switched Reluctance Motor.
+
+Software: MATLAB/Simulink.
+
+Analysis Type: Dynamic performance analysis, torque ripple evaluation, and magnetic flux variation.
+
+Control Feedback: Position sensor-based speed and current feedback loops.
+
+Purpose: To analyze the electromagnetic and mechanical behavior of SRM drives under varying load conditions.
+
+📈 Simulation Results & Analysis
+The following results demonstrate the system's efficiency:
+
+Control System: Advanced architecture featuring hysteresis band integration.
+
+Speed Response: Transient and steady-state performance reaching 200 rad/s.
+
+Torque Analysis: Evaluation of instantaneous torque and characteristic ripple.
+
+Phase Currents: Switching logic visualization via hysteresis controller.
+
+⚙️ Reproducibility
+Engineers and researchers can use this repository to:
+
+Validate SRM control algorithms.
+
+Analyze torque characteristics for electric vehicle or industrial applications.
+
+Test different hysteresis band values to optimize switching frequency.
+
+📬 Contact
+For professional inquiries or technical collaboration:
+
+Developer: BYKforARGE
+
+Title: Electrical & Electronics Engineer / Power Electronics Engineer
+
+LinkedIn: https://www.linkedin.com/in/mehmet-akif-baykal-29013121a/
+
+Email: mabaykal78@gmail.com
 
 
-
-This repository contains a \*\*MATLAB/Simulink\*\* simulation for the closed-loop speed control of a \*\*Switched Reluctance Motor (SRM)\*\*. The project focuses on utilizing hysteresis current control to analyze dynamic performance, torque characteristics, and speed regulation.
-
-
-
-\## Key Features
-
-\- \*\*Control Strategy:\*\* Closed-loop speed control with Hysteresis Current Control.
-
-\- \*\*Power Stage:\*\* Asymmetric Bridge Converter.
-
-\- \*\*Feedback System:\*\* Position sensor-based speed and current feedback.
-
-\- \*\*Objective:\*\* Achieving reference speed (200 rad/s) with high steady-state stability.
-
-
-
-\## Project Structure
-
-\- `SRM\_Simulation.slx`: The main Simulink model file.
-
-\- `srm64\_60kw.mat`: Data file containing the characteristic motor parameters.
-
-\- `SRM\_Parameters.m`: MATLAB script for initializing simulation variables.
-
-\- `images/`: Folder containing simulation waveforms and the control schematic.
-
-
-
-\## Simulation Results
-
-
-
-\### 1. Control System Schematic
-
-The advanced SRM control architecture featuring the hysteresis band and position sensor integration.
-
-!\[Control Schematic](images/srm\_schematic.png)
-
-
-
-\### 2. Speed Performance
-
-The transient and steady-state response of the motor reaching the reference speed.
-
-!\[Speed Response](images/srm\_speed.png)
-
-
-
-\### 3. Electromagnetic Torque Analysis
-
-Analysis of the instantaneous torque produced by the motor and its characteristic torque ripple.
-
-!\[Torque Analysis](images/srm\_torque.png)
-
-
-
-\### 4. Phase Currents
-
-Phase currents ($I$) switched by the hysteresis controller, showing the switching logic between phases.
-
-!\[Phase Currents](images/srm\_current.png)
-
-
-
-\### 5. Magnetic Flux Variation
-
-The variation of magnetic flux ($\\psi$) during the motor operation, illustrating the magnetic characteristics.
-
-!\[Magnetic Flux](images/srm\_flux.png)
-
-
-
----
-
-\*\*Developed by BYK for ARGE\*\* \*Electrical \& Electronics Engineer | Power Electronics \& Motor Drives Specialist\*
 
